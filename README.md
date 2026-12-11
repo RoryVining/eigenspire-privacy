@@ -7,6 +7,7 @@ This public repository is the app’s **overview** and **privacy policy**. It is
 - **Privacy policy (Google Play):** https://roryvining.github.io/eigenspire-privacy/
 - **This overview:** https://github.com/RoryVining/eigenspire-privacy
 - **Web overview:** https://roryvining.github.io/eigenspire-privacy/overview.html
+- **Features:** https://roryvining.github.io/eigenspire-privacy/features.html
 
 Package: `com.octaspire.app`
 
